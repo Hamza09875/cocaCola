@@ -1,0 +1,244 @@
+   * {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ec1b3b;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navigation {
+            position: sticky;
+            left: 0;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            width: 100%;
+            padding: 10px 40px;
+            box-shadow: 2px 2px 2px white;
+        }
+
+        .navigation .logo {
+            color: red;
+            font-size: 1.7rem;
+            font-weight: 700;
+        }
+
+        .navigation ul {
+            display: flex;
+            align-items: center;
+            gap: 5rem;
+        }
+
+        .navigation ul li a {
+            color: red;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        .menu {
+            display: none;
+
+        }
+
+        .bar {
+            display: block;
+            width: 26px;
+            height: 3px;
+            margin: 5px auto;
+            border-radius: 5px;
+            background: black;
+            transition: all 0.5s;
+        }
+
+        .menu .bar:nth-child(1),
+        .menu .bar:nth-child(3) {
+            background: red;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        main h2 {
+            color: white;
+        }
+
+        main p {
+            font-size: 16px;
+        }
+
+
+
+        .texto {
+            max-width: 600px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .card {
+            padding: 10px 20px;
+            width: 300px;
+            height: 250px;
+            border-radius: 10px;
+            border: 1px solid black;
+            text-align: center;
+            gap: 10px;
+            background-color: white;
+            animation: 2s ease-in infinite alternate;
+        }
+
+        @keyframes cartao {
+            from {
+                transform: translateY(0);
+
+            }
+
+            to {
+                transform: translateY(5px);
+            }
+        }
+
+        .card a {
+            background-color: white;
+            padding: 5px;
+            border-radius: 5px;
+            color: #ec1b3b;
+        }
+
+        .card .btn-sprite {
+            background-color: #219f59;
+
+            border-radius: 5px;
+            color: white;
+            padding: 10px;
+        }
+
+        .card .btn-sprite:active {
+            opacity: 0.5;
+        }
+
+        .card .btn-fanta {
+            background-color: #f89b15;
+            color: white;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .card .btn-fanta:active {
+            opacity: 0.5;
+        }
+
+
+        .card .btn-cocacola {
+            background: #ec1b3b;
+            color: white;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .card .btn-cocacola:active {
+            opacity: 0.5;
+        }
+
+        footer {
+            margin-top: 100px;
+            background-color: white;
+            width: 100%;
+            border-top: 2px solid black;
+            height: 200px;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .icons a {
+            margin-top: 20px;
+            margin-left: 20px;
+            font-size: 25px;
+            color: #ec1b3b;
+        }
+
+        .navegacao a {
+            color: black;
+            margin-left: 20px;
+        }
+
+        .text p {
+            position: sticky;
+            left: 0;
+            bottom: 0;
+
+            background-color: black;
+        }
+
+        .footer-c {
+            background-color: black;
+            text-align: center;
+            color: white;
+        }
+
+
+        @media (max-width: 800px) {
+            .navigation {
+                padding: 18px 20px;
+            }
+
+            .menu {
+                display: block;
+                cursor: pointer;
+            }
+
+            .menu.ativo .bar:nth-child(1) {
+                transform: translateY(8px)rotate(45deg);
+            }
+
+            .menu.ativo .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu.ativo .bar:nth-child(3) {
+                transform: translateY(-8px)rotate(-45deg);
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                right: -100%;
+                width: 100%;
+                height: 100%;
+                background: white;
+                flex-direction: column;
+                transition: all 1s;
+            }
+
+            .nav-menu.ativo {
+                right: 0;
+            }
+
+            .nav-item {
+                margin: 16px auto;
+            }
+
+            main {
+                flex-direction: column;
+            }
+
+        }
